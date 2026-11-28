@@ -26,7 +26,7 @@ $(NAME): $(OBJ)
 	$(CC) $(OBJ) -o $(NAME)
 
 %.o: %.cpp
-	$(CC) -c $< -o $@ 
+	$(CC) $(CFLAGS) -c $< -o $@
  
 clean:
 	rm -f $(OBJ)
@@ -34,4 +34,6 @@ clean:
 fclean: clean
 	rm -f $(NAME)
 
-re: fclean all
+re: 
+	$(MAKE) fclean
+	$(MAKE) all

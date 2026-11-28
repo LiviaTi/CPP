@@ -10,18 +10,24 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#pragma once
-#include "Contact.hpp"
-#include <iostream>
+#ifndef PHONEBOOK_HPP
+# define PHONEBOOK_HPP
+
+# include "Contact.hpp"
+# include <iostream>
+# include <string>
+
 
 class PhoneBook {
 	private:
 		Contact	_contacts[8];
 		int		_index;
+		int		_count;
 	public:
-		int getIndex() const;
-		void searchContact(int index);
-		void addContact(int index);
 		PhoneBook();
 		~PhoneBook();
+		int		getIndex() const;
+		void	searchContact(int index);
+		void	addContact();
 };
+#endif

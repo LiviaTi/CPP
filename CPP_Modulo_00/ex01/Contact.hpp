@@ -27,11 +27,12 @@ class Contact{
 		const std::string getFirstName() const;
 		void setFirstName(std::string firstName);
 		const std::string getLastName() const;
-		void setFirstName(std::string lastName);
+		void setLastName(std::string lastName);
 		const std::string getNickname() const;
 		void setNickname(std::string nickname);
-		const std::string getSecret() const;
-		void setSecret(std::string secret);
 		const std::string getPhone() const;
 		void setPhone(std::string phone);
+		const std::string getSecret() const;
+		void setSecret(std::string secret);
+		
 };
