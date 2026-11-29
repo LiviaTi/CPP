@@ -6,12 +6,14 @@
 /*   By: liferrei <liferrei@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/18 15:05:13 by liferrei          #+#    #+#             */
-/*   Updated: 2025/12/18 15:21:01 by liferrei         ###   ########.fr       */
+/*   Updated: 2026/11/28 17:12:52 by liferrei         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#pragma once
-#include <string>
+#ifndef CONTACT_HPP
+# define CONTACT_HPP
+
+# include <string>
 
 class Contact{
 	private:
@@ -22,17 +24,17 @@ class Contact{
 		std::string _phone;
 	public:
 		Contact();
-		Contact(std::string firstName, std::string lastName, std::string nickname, std::string secret, std::string phone);
 		~Contact();
-		const std::string getFirstName() const;
+		std::string getFirstName() const;
 		void setFirstName(std::string firstName);
-		const std::string getLastName() const;
+		std::string getLastName() const;
 		void setLastName(std::string lastName);
-		const std::string getNickname() const;
+		std::string getNickname() const;
 		void setNickname(std::string nickname);
-		const std::string getPhone() const;
+		std::string getPhone() const;
 		void setPhone(std::string phone);
-		const std::string getSecret() const;
+		std::string getSecret() const;
 		void setSecret(std::string secret);
 		
 };
+#endif

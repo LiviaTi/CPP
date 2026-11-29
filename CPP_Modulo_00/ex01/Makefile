@@ -6,27 +6,27 @@
 #    By: liferrei <liferrei@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/12/18 14:10:24 by liferrei          #+#    #+#              #
-#    Updated: 2025/12/18 14:50:17 by liferrei         ###   ########.fr        #
+#    Updated: 2026/11/28 17:24:23 by liferrei         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
 NAME = phonebook
-CC = c++
-CFLAGS = -Wall -Wextra -Werror -std=c++98
+CXX = c++
+CXXFLAGS = -Wall -Wextra -Werror -std=c++98
 
 
 SRC = \
-	PhoneBook.cpp
+	PhoneBook.cpp main.cpp Contact.cpp
 
 OBJ = $(SRC:.cpp=.o)
 
 all: $(NAME)
 
 $(NAME): $(OBJ) 
-	$(CC) $(OBJ) -o $(NAME)
+	$(CXX) $(OBJ) -o $(NAME)
 
 %.o: %.cpp
-	$(CC) $(CFLAGS) -c $< -o $@
+	$(CXX) $(CXXFLAGS) -c $< -o $@
  
 clean:
 	rm -f $(OBJ)
@@ -37,3 +37,5 @@ fclean: clean
 re: 
 	$(MAKE) fclean
 	$(MAKE) all
+
+.PHONY: all clean fclean re

@@ -6,7 +6,7 @@
 /*   By: liferrei <liferrei@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/18 14:59:45 by liferrei          #+#    #+#             */
-/*   Updated: 2025/12/18 17:18:11 by liferrei         ###   ########.fr       */
+/*   Updated: 2026/11/28 17:32:25 by liferrei         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,8 +15,6 @@
 
 # include "Contact.hpp"
 # include <iostream>
-# include <string>
-
 
 class PhoneBook {
 	private:
@@ -26,8 +24,7 @@ class PhoneBook {
 	public:
 		PhoneBook();
 		~PhoneBook();
-		int		getIndex() const;
-		void	searchContact(int index);
+		void	searchContact();
 		void	addContact();
 };
 #endif

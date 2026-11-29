@@ -11,8 +11,8 @@
 # **************************************************************************** #
 
 NAME = megaphone
-CC = c++
-CFLAGS = -Wall -Wextra -Werror -std=c++98
+CXX = c++
+CXXFLAGS = -Wall -Wextra -Werror -std=c++98
 
 
 SRC = \
@@ -23,10 +23,10 @@ OBJ = $(SRC:.cpp=.o)
 all: $(NAME)
 
 $(NAME): $(OBJ) 
-	$(CC) $(OBJ) -o $(NAME)
+	$(CXX) $(OBJ) -o $(NAME)
 
 %.o: %.cpp
-	$(CC) $(CFLAGS) -c $< -o $@
+	$(CXX) $(CXXFLAGS) -c $< -o $@
  
 clean:
 	rm -f $(OBJ)
@@ -37,3 +37,5 @@ fclean: clean
 re: 
 	$(MAKE) fclean
 	$(MAKE) all
+
+.PHONY: all clean fclean re
