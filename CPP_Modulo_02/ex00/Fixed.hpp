@@ -5,8 +5,8 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: liferrei <liferrei@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/05 22:45:09 by liferrei          #+#    #+#             */
-/*   Updated: 2026/12/05 22:54:50 by liferrei         ###   ########.fr       */
+/*   Created: 2026/12/05 22:20:09 by liferrei          #+#    #+#             */
+/*   Updated: 2026/12/05 22:58:50 by liferrei         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,7 @@
 # define FIXED_HPP
 
 class Fixed {
+	
 	private:
 		int					_value;
 		static const int	_fractionalBits = 8;

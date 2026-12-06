@@ -15,6 +15,7 @@
 
 # include <iostream>
 
+
 class Fixed {
 	private:
 		int					_value;
